@@ -6,8 +6,8 @@ pipeline {
             steps {
                 echo 'Starting the build stage'
 
-                sh 'git fetch origin main'
-                sh 'git pull --rebase origin main'
+                sh 'git fetch Node_CODE main'
+                sh 'git pull --rebase Node_CODE main'
 
                 sleep 5
 
