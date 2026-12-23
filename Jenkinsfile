@@ -1,4 +1,3 @@
-
 pipeline {
     agent any
 
@@ -32,15 +31,16 @@ pipeline {
             }
         }
     }
-       post {
+
+    post {
         success {
             echo 'Pipeline ran successfully'
         }
+
         failure {
             echo 'Pipeline failed'
-           }
-      }
-
+        }
+    }
 }
 
 
